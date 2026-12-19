@@ -1,6 +1,6 @@
 module github.com/mikesmitty/chilly-boy
 
-go 1.25.0
+go 1.25.9
 
 toolchain go1.26.2
 
@@ -16,7 +16,7 @@ require (
 	go.einride.tech/pid v0.2.0
 	golang.org/x/sync v0.20.0
 	golang.org/x/text v0.36.0
-	gonum.org/v1/gonum v0.17.0
+	gonum.org/v1/gonum v0.18.0
 	periph.io/x/conn/v3 v3.7.3
 	periph.io/x/host/v3 v3.8.5
 )
@@ -41,7 +41,7 @@ require (
 	go.yaml.in/yaml/v3 v3.0.4 // indirect
 	golang.org/x/exp v0.0.0-20240325151524-a685a6edb6d8 // indirect
 	golang.org/x/net v0.44.0 // indirect
-	golang.org/x/sys v0.36.0 // indirect
+	golang.org/x/sys v0.42.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
